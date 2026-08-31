@@ -3,7 +3,8 @@ title: "Recent Talks and Interviews"
 ---
 
 ## Talks
-* Invited keynote: “Championing Public Data: Data Professionals in Civic Life” for the International Association for Social Science Information Service and Technology Conference. Virtual. June 2, 2026.
+* Invited keynote: ["Public Data as a Public Good: Lessons from the Data Rescue Project and Beyond."](https://zenodo.org/records/22119139) FORC Camp, New York University, NYC. August 26, 2026.
+* Invited keynote: [“Championing Public Data: Data Professionals in Civic Life” for the International Association for Social Science Information Service and Technology Conference.](https://lyndamk.github.io/posts/2026-06-10-IASSIST2026/) Virtual. June 2, 2026.
 * Invited panel: “Future Directions for Digital Scholarship" for the Forging the Future of Digital Scholarship: People, Projects, Priorities 
 symposium at Brown University. Providence, RI. May 1, 2026.
 * Invited keynote: “Public Data Stewardship in Challenging Times" for the Research Libraries UK Conference. Virtual. March 26, 2026.
@@ -23,3 +24,10 @@ symposium at Brown University. Providence, RI. May 1, 2026.
 * [THE podcast: university libraries – and librarians – that are leading the change.](https://www.timeshighereducation.com/campus/campus-talks-university-libraries-and-librarians-are-leading-change) Times Higher Education. July 10, 2025. 
 * Lauren Collister. [With Government Data at Risk, These Volunteers are Taking Action.](https://katinamagazine.org/content/article/future-of-work/2025/with-government-data-at-risk-volunteers-take-action) Katina Magazine. May 6, 2025. 
 * Lisa Peet. [Coordinating Data Rescue Efforts.](https://www.libraryjournal.com/story/coordinating-data-rescue-efforts-qa-with-lynda-kellam) Library Journal. April 2, 2025.
+
+## Recent Published Works
+* Bohman, L., Kellam, L., & Narlock, M. (2026). [The Data Rescue Project: A Collaborative Effort to Preserve At-Risk U.S. Federal Data.](https://muse.jhu.edu/pub/1/article/999941) Library Trends, 75(1), 72-90.
+* Phegley, L. & Kellam, L. (2025). [How are we FAIR-ing? Creating a FAIR self-assessment checklist for data repositories.](https://iassistquarterly.com/index.php/iassist/article/view/1152) IASSIST Quarterly. doi.org/10.29173/iq1152
+* Howe, S. & Kellam, L. (2024). [European statistics and data. The Handbook for European Studies Librarians.](https://open.lib.umn.edu/europeanstudieslibrarians/) 
+Minneapolis: University of Minnesota Press.
+
