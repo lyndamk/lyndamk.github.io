@@ -1,0 +1,172 @@
+---
+title: "Public Data as a Public Good for the NYU FORC Camp"
+author: "Lynda Kellam"
+date: "2026-08-26"
+categories: [data rescue, speech, government data, data resilience, advocacy]
+description: "We need rescue, advocacy, and resilience planning for public data"
+---
+
+<iframe src="2026-08-26 NYU.pdf" style="width:100%; height:400px; border:none;" allowfullscreen></iframe>
+The following text is for my keynote at the FORC Camp at NYU in August 2026. Slides are available on Zenodo: Kellam, L. (2026, August 26). Public Data as a Public Good: Lessons from Data Rescue and Beyond. Zenodo. Foundations of Research Computing FORC Camp, New York, NY. [https://doi.org/10.5281/zenodo.22119139](https://doi.org/10.5281/zenodo.22119139)
+
+---
+
+Over the past nineteen months, I've been working as a founder and leader with the Data Rescue Project, a national volunteer initiative focused on rescuing and preserving at-risk federal public data. We began as a crisis response when we saw data and websites being removed from federal government resources. We've recently shifted from crisis mode to advocating for public data from our roles as librarians. We argue that public data matters. Access to our nation's data heritage needs to be maintained and often defended. It cannot be taken for granted.
+
+In this presentation, I'll discuss why government data matters, how public datasets have become vulnerable, and the role librarians and researchers play in ensuring their long-term availability. I'll focus mainly on the DRP's work, but I also want to broaden the scope to talk about the ecosystem of efforts to protect, preserve, and ensure the continuity of public data. I'll close with some ways for you to get involved, if you'd like.
+
+## My Census Story
+
+The data rescue community recognizes that our work is in a niche area. It can be challenging to encourage people who don't already make the connections or think the way we do to care about government data. Because of that, we've talked a lot about "Data Stories"--ways to make government data more engaging, more alive, or more immediate. So, in the interest of data storytelling, I'll begin with a story from the earlier part of my career. 
+
+In 2013, I was the data librarian at the University of North Carolina at Greensboro. I often taught workshops on finding and using datasets for a variety of classes. One day in the fall semester, I taught a workshop for a Marketing class. The students were asked to develop marketing plans for local NGOs in the Greensboro community. One of the sources we used to answer their questions was the Census Bureau's American FactFinder, which, at the time, was the portal for accessing the American Community Survey and the Decennial Census, the premier population surveys in the US. 
+
+When librarians prepare for classes, we often use practice questions or scenarios. In my preparation, I realized that American FactFinder was the best source for most of their work. This was especially true because our library had a modest collection budget and few other sources beyond freely available government data. I demoed FactFinder, and we got about halfway through the class. Things were going swimmingly. I was about to give them some time to work on their own. Then, suddenly, American FactFinder was no longer available, and we could only access this site.
+
+![The Census website in October 2013 screenshot from Wayback Machine.](censussite-2013.png) 
+
+AFF went down because of an OMB interpretation of the law during a federal government shutdown. The Office of Management and Budget determined that the public benefit of accessing general information did not justify spending money or keeping staff on duty to maintain websites during a funding lapse. As a result, the Census Bureau shut down access entirely and posted this message.  
+
+The action had an incredible impact on the course of our class. For one, the students had to pivot because the downtime for these sites lasted about three weeks. Moreover, as I said, we relied heavily on public data sources. Compared to other schools, we did not have a large budget for collections, let alone for vendor databases that could sometimes cost more than $10k. We simply couldn't afford them. We were dependent on public data that came to us for free from the government. It was especially difficult for us to justify paying for access to databases that repackaged public data.  
+
+The reason the story resonates with me now is the importance of access to public data as a public good and the implications we face when that access is lost. This experience shaped my understanding of the importance of public data for those who need it. In the data rescue community, we often talk about public data as infrastructure. As with infrastructure like roads and bridges, we tend to recognize its importance only when it is failing. When it is freely available, it is much harder to recognize its importance.  
+
+But a major difference between public data and other public goods is that alternatives come with a cost or may be less trustworthy. The people most often affected by the loss of public access are those with the fewest alternatives. In my case, my students lost access to the source that made their work possible. Another university with more money might have had another option. We didn't. 
+
+My students didn’t see themselves as federal data users when they walked into the classroom. They were marketing students trying to help local nonprofits. But the questions they asked relied on a federal data infrastructure they had probably never considered until it disappeared. 
+This moment in 2013 really brought home to me the importance of public data and the continued flow of public data to the American public. 
+
+## Public Data in the US
+
+In the United States, the federal government produces an incredible amount of data. When I was starting out in 2007, I would often leaf through a publication called the Statistical Abstract of the United States. This was a government-published compendium of statistics. I was always amazed by the variety of topics you could find in the publication--from the obvious, like vital statistics, disability status, and prices, to recreational activities (such as the table on the slide).  
+
+Until I started my job, I hadn’t realized the extent of the information our government collects and makes available about our society. In addition, much of that data is freely available and in the public domain, with only limited exceptions. Because of those two facts (a large producer and the public domain), sources of federal data permeate our everyday lives, whether we're aware of it or not. 
+
+A recent publication by Denise Ross and Christopher Steven Marcum drives that point home in an accessible and playful way. I encourage you to take a look at it. The [Federal Data Field Guide](https://www.federaldatafieldguide.us) shows that public data isn't a neat category. Public data takes many forms and has a wide range of impacts on our daily lives in the US and on the lives of people around the world. The key point is that Federal public data is essential infrastructure for researchers and academics, local governments, communities, civil society, and private actors. 
+
+Federal data is incorporated into research articles, news stories, business plans, public health services, local planning, nonprofit programs, commercial databases, and countless other tools. In many cases, the person using a tool may not realize that federal public data is necessary for its existence. 
+To understand the challenges we have been facing with federal public data, you need a solid understanding of the federal statistical system. This is the collection of agencies and offices that govern this vast data collection in the US.
+
+The system consists of thirteen principal statistical agencies. Some, like the Census Bureau, we hear about every day, and others, like the National Center for Education Statistics, you may know for your areas of interest. Each operates under its own legislative authority and collects data for specific sectors. There is no centralized system within a national statistics agency. This contrasts with many other countries. It is complex and highly decentralized (so much so that Denice Ross says it technically can't be called a system). 
+
+This is a messy system, but the data it produces has been “widely trusted, widely used, and often the most authoritative source of information available on a variety of topics.” An online poll conducted in April by the Association of Science and Technology Centers found that, on a weekly basis, more than 90% of people use federal data sources, including job market reports, food safety warnings, and other information. You've probably used federal data today, especially if you checked the weather forecast. 
+
+This is part of what makes public data infrastructure difficult to advocate for. People encounter the product without seeing the system behind it. They see the weather forecast, the unemployment rate, a population estimate, or a food recall. They don't see the agencies, statisticians, librarians, IT staff, and years of experience required to produce that information.
+
+Now, there is broad recognition that the system needs modernization. The American Statistical Association noted this in a 2024 report titled The Nation's Data at Risk, which emphasized treating public data as infrastructure. However, reform has been challenging because of the system's decentralized nature and underfunding. We know changes are needed, and those discussions have been ongoing for a long time. 
+
+These longstanding structural problems shouldn’t be confused with the quality of the data itself. As I said, the federal statistical system has continued to produce extraordinarily valuable and authoritative data despite those constraints. It simply means that our federal data infrastructure is as vulnerable as physical infrastructure and is subject to technological, economic, and, as we’ve seen this year, political pressures. So when I talk about what happened in 2025, I'm not talking about disruption to a perfectly stable system. I'm talking about pressure being applied to infrastructure with known vulnerabilities. 
+
+## Past ... Months
+
+Hopefully, that provided a clearer understanding of the current lay of the land — why public data is important and the challenges with the current system. That framing is necessary to understand what the data rescue community has experienced over the past 19 months. In the next section, I'll briefly discuss what happened and then the responses.
+
+On January 29, 2025, the Centers for Disease Control and Prevention (CDC) removed and modified several datasets to comply with presidential executive orders regarding definitions of sex, gender, and equity. This included the Behavioral Risk Factor Surveillance System (BRFSS), one of the most important datasets. In addition, on February 1, 2025, the main website for the US Agency for International Development (USAID) was taken offline as the agency was absorbed into the State Department. The USAID website contained a large amount of data and databases.
+
+Those actions were only the beginning of a series of shifting political priorities, administrative changes, restructuring, and budget cuts that affected how data are collected, maintained, made accessible, and preserved in the United States. 
+
+This year, we are learning more about the real impact of data loss. Over the past year, Chris Marcum has estimated that roughly 3,000 datasets have been fully removed from federal sources, many from USAID. That number may sound small, but each dataset represents a tremendous amount of labor. In addition, we know that the Department of Agriculture terminated a report on household food security. The CDC stopped releasing data on maternal and infant mortality and reduced staffing for the Pregnancy Risk Assessment Monitoring System. Gender identity questions were removed from the National Crime Victimization Survey. The Department of Homeland Security ended access to HIFLD, a geospatial dataset essential for infrastructure mapping.
+
+Disappearance is only one challenge. A dataset may remain online even after the survey that created it is discontinued or after questions are removed from surveys. Staff reductions have eliminated expertise that took a long time to develop. A partner group, DataIndex, recently created the Federal Data Terminations Tracker, which provides more insight into what has been removed. 
+
+## Responses to Protect Public Data
+
+As a result of these changes, various communities have responded in different ways. In 2025, the primary response was data rescues. These efforts involved backing up federal data and making the datasets available through other means. Data rescues received significant attention, especially in the media. But there are other types of responses. In this section, I'll discuss three types: Rescue, Advocacy, and Resilience planning.
+Rescuing Public Data
+
+In February 2025, many people responded to the website changes by hoarding data on their personal storage devices. The Data Hoarders subreddit was actively working to back up as much as possible. In addition, some universities were hosting data-rescue events focused on their researchers' specific data needs. 
+
+These efforts were commendable and well-timed. But those of us who eventually became the DRP believed that hoarding data for specific communities wasn't enough. We found these efforts insufficient and, in some ways, antithetical to the purpose and value of public data. If the data started as a public resource, our goal couldn't simply be to make sure that a single researcher or university had a copy. Those rescues needed to remain public, too. 
+
+As such, members of three data professionals organizations--[IASSIST](https://iassistdata.org), [RDAP](https://rdapassociation.org), and the [Data Curation Network](https://datacuration.network)-- decided to work together. We quickly created The Data Rescue Project in early February 2025 as a way to channel frustration and fear into a productive outlet that benefits all. 
+
+We started as a group of volunteers committed to saving data. We evolved into a grassroots volunteer network that organizes rapid-response rescue efforts when federal data is at risk. We also coordinate preservation and access and build capacity so more people know how to act when data are threatened.
+
+Since our launch, our volunteers have rescued more than 4600 datasets from over 100 federal agencies and offices. That scale was only possible because of a distributed, volunteer-driven model and our ability to organize volunteers effectively. 
+
+While the numbers might seem small, data rescue requires careful attention to documentation, metadata, and dataset care. Rescuing datasets can take hours of a single person's time. We have techniques to automate parts of the work, but ensuring that a dataset is complete and well documented is a slow process. To guide our work, we have been using practices from the data librarian community, such as the Data Curation Network's CURATED workflow and other established workflows. 
+
+To initiate a rescue, someone identifies a dataset as potentially at risk. A volunteer determines what the dataset actually consists of. Is it a CSV on a webpage? Is it an API? Are there multiple years? Where is the codebook? Is there any technical documentation elsewhere on the agency website? Are there links that must be preserved to understand what these files mean?
+
+Once you download the files, you still need to ask questions: Did you get everything? Does the dataset open? Are there multiple versions? Can someone five years from now understand where it came from and what the variables mean?
+
+This is why the expertise of librarians and archivists matters. Preservation is not simply copying and backing up files. A file without context is not useful and certainly not suitable for long-term preservation. 
+
+In addition, rescue doesn’t matter if no one can access the data afterward. One of our priorities was to make rescued data accessible as quickly as possible. To that end, we partnered with [ICPSR at the University of Michigan](https://www.icpsr.umich.edu/sites/icpsr/home).
+
+ICPSR is the oldest data archive in the country, specializing in behavioral and social science data. In 2017, they created a repository called [DataLumos](https://www.icpsr.umich.edu/sites/datalumos/home) specifically for public government data. DataLumos provides persistent identifiers, metadata standards, and long-term stewardship, moving us away from ad hoc storage. 
+
+Our partnership with ICPSR has been a major contributor to our success. Without Maggie Levenstein and ICPSR's willingness to let us use DataLumos, none of our work would have been possible. We would not have had a place to make all this data available. Our goal is to have a copy in a repository where others can access it, cite it, and continue to use it into the future.
+
+We also knew that rescued data could become scattered across platforms and organizations. In 2017, many of the rescued datasets were sent to various repositories, but the exact locations of all the datasets remain somewhat unclear. 
+
+To address that challenge, we partnered with the [New America Institute](https://www.newamerica.org), a think tank, to build the [Data Rescue Project Portal](https://portal.datarescueproject.org). The portal doesn’t host data itself—it catalogs rescue efforts and points users to where the data lives now and in the future. Our goal is to keep this tool available to the community for the long term. We are working to preserve not only the data but also the paths to the backed-up data.
+
+The Data Rescue Project is not the only organization working on data rescue. We're part of a broader group of people and organizations concerned about the future of public data. Each organization brings different areas of expertise—technical, archival, legal, or advocacy-focused. Our work is made possible by collaboration across institutions and disciplines.
+
+The urgency of 2025 has eased, and we don't need to conduct rapid-response rescues as often. This has given the DRP space to work with and develop coordinated efforts across a variety of sectors. Rescue was our first response. By the end of 2025, it was increasingly clear to us that rescue could not be the whole response.
+
+The threat to public data isn't just about data disappearing. It's also about discontinuing surveys, removing questions, and removing expertise through staff reductions. All of the things I've described today. And there is an important limit to what we can do as rescuers: we can preserve what exists. We cannot rescue data that was never collected. 
+
+## Advocating for Public Data
+
+Seeing all the events of 2025 has helped me recognize the need to stand up and speak out for public data. In January 2026, the DRP steering committee held a retreat and decided that, in addition to backing up at-risk data, the second part of our mission would be to advocate for public data. We do this through presentations like this one and other events.
+
+Of course, we aren't alone in this, and sometimes other organizations are better positioned to take advocacy action. I'll talk about a few of those as well.
+We have spoken to many journalists over the past 19 months. Many times, they ask me, "Why does this effort matter?" It matters because government data tells the story of who we are as a nation. Without it, people disappear, inequities become harder to trace, and accountability can erode.
+
+We've encouraged our volunteers to share their data user stories. I'll give one example. We heard from a social and psychiatric epidemiologist who focuses on improving surveillance of eating disorders among youth. They use the Youth Risk Behavior Surveys to do this work. They noted that the prevalence of eating disorders is high, especially among LGBTQ+ youth. The Youth Risk Behavior Surveys are the only source of updated, representative data on eating disorders among American youth. The CDC's decision not to process gender identity data means that her team won't be able to obtain estimates of eating disorders among trans youth, a population that experiences particularly high rates of eating disorders.
+
+These are the kinds of stories we need to be shouting from the rooftops. They are why public data is so important. I encourage you to think about your data user story — how you use public data and what the loss of it means to you. Then write to your representatives, local leaders, and others to explain why this data matters. 
+We also organize events and respond to emerging issues. One example is the LGBTQ Data Rescue Hackathon, co-hosted by ICPSR, the Williams Institute, and the Movement Advancement Project. During this hackathon, we looked for changes in variables related to gender identity.
+
+We highlight issues in the news, such as the recent ban on noise infusion as a statistical disclosure limitation technique. You can sign up for our weekly news update to stay informed. 
+
+[DataIndex](https://dataindex.us) is also a key advocacy player to know about. If you are not following them yet, I encourage you to subscribe to their newsletter immediately. DataIndex has a wealth of information about the federal data ecosystem and ways you can get involved. One of its main activities is to encourage public comment on agency change requests. Every time the government makes a change to a survey or a form, you have the right to weigh in on that decision, either as an individual or as part of an organization. Go to the DataIndex.us website to learn about the proposed changes and leave your comments.
+
+In addition, the [Association of Public Data Users (APDU)](https://apdu.org) is a great place to learn about advocacy for public data. Through this network, you can learn about public data, the technology impacts on public data, and much more.
+
+Finally, the [American Statistical Association](https://www.amstat.org), in addition to being the organization for America's statisticians, has been conducting research on the federal statistical system. In addition to the early report called Nation's Data At Risk, its recent report, called Modernizing the Federal Statistical System, provides insight into what has been happening as well as recommendations for future policy changes.
+
+These organizations complement each other exceptionally well. DataIndex helps people monitor and intervene in proposed changes. APDU organizes the community of public data users. ASA brings the expertise and voice of the statistical profession. We need these different forms of advocacy because the public data ecosystem is so broad.
+
+## Creating Resilient Public Data
+
+Advocacy helps protect the system we have. But we also need to ask a different question: what would a public data ecosystem look like if resilience were something we designed for rather than something we improvised during a crisis?
+
+We are planning for the future of public data in various ways. I won't be able to talk about all of those efforts today, but I will highlight the ones I am involved with.
+One approach to creating a resilient system is to provide the tools needed to those in the future. In the US, we had a data rescue response in 2017, but unfortunately many of the workflows and processes have been lost over the past few years. We had few people to turn to or models to follow. The DRP steering committee does not want that to happen again.
+
+To leave a model for the future, we are creating a DRP Rapid Response Toolkit that documents our processes, workflows, reflections, and more. It's a lightweight website that goes deep into the successes and challenges we have faced. We recognize that the DRP will sunset at some point, but we want to do so responsibly. We also want to leave this behind because we know it will happen again. Data will be used as a political tool at some other time, in some other country. We want people to be ready to act.
+
+A broader effort was organized by the Center for Open Science, with support from the Robert Wood Johnson Foundation. They brought together a group of experts to consider a challenge: How can we build a more resilient research data ecosystem that is resistant to single points of failure?
+
+The focus of this group, called the [Coalition for Resilient Research Data Infrastructure](https://www.cos.io/crrdi) is the scientific repository data ecosystem, a subset of federal public data. The research data system is complex, spanning thousands of repositories, staff, and data practitioners across many domains.
+
+We recently released a draft of the strategic plan for community comment, intended to serve as an anchor for the community to organize around. We're soliciting comments on the draft plan through September, and I encourage you to share your feedback.
+
+What interests me about this work is the shift in mindset. In early 2025, we were all asking, “How do we save this?" A longer-term question is: how do we build systems in which the failure of one website, one repository, one program, or one institution does not mean that access disappears? Data rescue is necessarily reactive. Resilience requires thinking ahead.
+
+## Bringing Efforts Together
+
+These three types of efforts—rescue, advocacy, and resilience planning—are the key focus areas for the DRP and other groups. One of the most important lessons we've learned is that data rescue has limits. We can preserve data that has already been created. We cannot rescue data that was never collected. We cannot recreate a discontinued survey. And we cannot replicate the expertise of the people who spent their careers designing and maintaining these systems. 
+
+We also cannot assume that backing up data alone guarantees meaningful access. We need to maintain repositories, preserve documentation, make data discoverable, teach people how to use it, and explain why it matters. 
+
+We know that public data matters, but public access to public data is not an inherent property. Maintaining access requires that we rescue it, advocate for the importance of public data, and continue planning for the possible futures we face. Rescue, Advocacy, and Resilience are all necessary to maintain access to public data. 
+
+## Ways to Help
+
+There are many ways to get involved if you are interested.
+- You can participate in public comment efforts.
+- You can help rescue data if you consider it at risk.
+- You can advocate for public data with your local leaders and representatives.
+- And you can use rescued data as a tool to teach and advocate for the importance of public data. 
+
+For those of us who are librarians, I argue that we can make public data more visible. We can help our communities understand where the information they rely on comes from. We can teach students and researchers not only how to find government data but also why the systems that create and maintain it matter. 
+
+I started in my classroom in 2013, when I discovered firsthand what happens when public data suddenly isn’t public anymore. At the time, I was frustrated by that specific class and the problem in front of me. But the work of the past nineteen months has made me see that experience through a different lens. At the time, I thought of it primarily as an access problem for my students. Now I think of access from a broader perspective. Public access to public data is part of the public good. In a democracy, people have the right to access public information. 
+
+The federal government is the only institution that can collect certain kinds of public data at scale, and it is the only one mandated to share that information with the public at no charge. When that data disappears or becomes inaccessible, something essential to democratic participation is lost. Access to data is access to information, and access to information is how people participate in public life.
+
+Public data belongs to the people, but keeping it public requires work. We need people willing to preserve it, advocate for it, and build systems to keep it available for the future. 

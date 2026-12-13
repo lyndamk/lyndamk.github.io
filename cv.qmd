@@ -3,6 +3,7 @@ title: "Recent Talks and Interviews"
 ---
 
 ## Talks
+* Invited keynote: "Libraries, Research, and the Future We Build." Library Chapter of the Medical Library Association, Philadelphia, October 20, 2026.
 * Invited keynote: ["Public Data as a Public Good: Lessons from the Data Rescue Project and Beyond."](https://zenodo.org/records/22119139) FORC Camp, New York University, NYC. August 26, 2026.
 * Invited keynote: [“Championing Public Data: Data Professionals in Civic Life” for the International Association for Social Science Information Service and Technology Conference.](https://lyndamk.github.io/posts/2026-06-10-IASSIST2026/) Virtual. June 2, 2026.
 * Invited panel: “Future Directions for Digital Scholarship" for the Forging the Future of Digital Scholarship: People, Projects, Priorities 
