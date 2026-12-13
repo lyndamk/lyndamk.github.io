@@ -158,10 +158,10 @@ We know that public data matters, but public access to public data is not an inh
 ## Ways to Help
 
 There are many ways to get involved if you are interested.
-- You can participate in public comment efforts.
-- You can help rescue data if you consider it at risk.
-- You can advocate for public data with your local leaders and representatives.
-- And you can use rescued data as a tool to teach and advocate for the importance of public data. 
+* You can participate in public comment efforts.
+* You can help rescue data if you consider it at risk.
+* You can advocate for public data with your local leaders and representatives.
+* And you can use rescued data as a tool to teach and advocate for the importance of public data. 
 
 For those of us who are librarians, I argue that we can make public data more visible. We can help our communities understand where the information they rely on comes from. We can teach students and researchers not only how to find government data but also why the systems that create and maintain it matter. 
 
